@@ -35,8 +35,8 @@ modules:
       - --enable-openmp
     sources:
       - type: archive
-        url: https://github.com/LibRaw/LibRaw/archive/40fb564486681a04eba0318058b0519f4f69eba8.tar.gz
-        sha256: 929b84fc8b0fca23dff0f9142c9a5be1a754da07d9017be4b17e74dc73b34a46
+        url: https://github.com/LibRaw/LibRaw/archive/0dddc50275e5254eab3740232a1cdcdedc82a344.tar.gz
+        sha256: cb07cad9c5f59c5ef172163b837e6fc1266146681105fe435010792f03862146
       - type: patch
         path: libraw/fbdd-parallel.patch
       - type: patch
@@ -191,6 +191,6 @@ modules:
     sources:
       - type: git
         url: https://github.com/Bitpainter75/FerrumPix.git
-        tag: '0.9.96-1'
-        commit: 70b4e52b8b12ee47c54712cda836df51ac40efcf
+        tag: '0.9.96-2'
+        commit: 610a83f2d5881ebc393cdda27cbc726d346e4e4e
       - nuget-sources.json
