@@ -1,0 +1,72 @@
+Nikon HE/HE*: build without the decoder, report the files as unsupported.
+
+FerrumPix does not ship a decoder for Nikon's High Efficiency raw formats
+(HE and HE*) while their patent situation is unclear. This patch leaves the
+decoder in src/decoders/nikonhe.cpp out of the build unless
+LIBRAW_WITH_NIKONHE is defined, which no FerrumPix build does.
+
+The files are recognised exactly as before: open_file() succeeds, the
+metadata, the camera name and the embedded previews stay readable, and the
+decoder is still reported as nikon_he_load_raw(), now with
+LIBRAW_DECODER_UNSUPPORTED_FORMAT in its flags. Only unpack() changes: it
+returns LIBRAW_FILE_UNSUPPORTED instead of decoding the image. The three
+virtual decode loops keep stub bodies so the class layout and its vtable stay
+the same. Every other format is untouched.
+
+Against LibRaw 0dddc50275e5254eab3740232a1cdcdedc82a344, apply with patch -p1.
+The source files use LF line endings.
+
+--- a/src/decoders/nikonhe.cpp
++++ b/src/decoders/nikonhe.cpp
+@@ -32,6 +32,11 @@
+ #include <string>
+ #include <vector>
+ 
++/* Built without the Nikon HE/HE* decoder unless LIBRAW_WITH_NIKONHE is
++   defined. The file type is still recognised and its metadata and previews
++   stay readable; unpack() reports LIBRAW_FILE_UNSUPPORTED. */
++#ifdef LIBRAW_WITH_NIKONHE
++
+ #if !defined(_WIN32)
+ #if LibRawBigEndian
+ #define be64p(x) (x)
+@@ -3031,3 +3036,27 @@
+ 	if(rv)
+       throw LIBRAW_EXCEPTION_DECODE_RAW;
+ }
++
++#else /* !LIBRAW_WITH_NIKONHE */
++
++void LibRaw::nikon_he_load_raw()
++{
++    throw LIBRAW_EXCEPTION_UNSUPPORTED_FORMAT;
++}
++
++int LibRaw::nikonhe_decode_loop1(int, int, const void *, void *)
++{
++    return 1;
++}
++
++int LibRaw::nikonhe_decode_loop2(int, int, void *)
++{
++    return 1;
++}
++
++int LibRaw::nikonhe_decode_loop3(int, int, void *)
++{
++    return 1;
++}
++
++#endif /* LIBRAW_WITH_NIKONHE */
+--- a/src/utils/decoder_info.cpp
++++ b/src/utils/decoder_info.cpp
+@@ -120,6 +120,9 @@
+   else if (load_raw == &LibRaw::nikon_he_load_raw)
+   {
+     d_info->decoder_name = "nikon_he_load_raw()";
++#ifndef LIBRAW_WITH_NIKONHE
++    d_info->decoder_flags = LIBRAW_DECODER_UNSUPPORTED_FORMAT;
++#endif
+   }
+   else if (load_raw == &LibRaw::nikon_load_sraw)
+   {

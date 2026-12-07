@@ -41,16 +41,21 @@ modules:
         path: libraw/fbdd-parallel.patch
       - type: patch
         path: libraw/arw6-guard.patch
+      - type: patch
+        path: libraw/nikon-he-off.patch
       - type: file
         path: libraw/fbdd-parallel.patch
       - type: file
         path: libraw/arw6-guard.patch
+      - type: file
+        path: libraw/nikon-he-off.patch
       - type: shell
         commands:
           - autoreconf -fi
     post-install:
       - install -Dm644 fbdd-parallel.patch /app/share/licenses/io.github.bitpainter75.ferrumpix/libraw/fbdd-parallel.patch
       - install -Dm644 arw6-guard.patch /app/share/licenses/io.github.bitpainter75.ferrumpix/libraw/arw6-guard.patch
+      - install -Dm644 nikon-he-off.patch /app/share/licenses/io.github.bitpainter75.ferrumpix/libraw/nikon-he-off.patch
     cleanup:
       - /include
       - /lib/pkgconfig
@@ -191,6 +196,6 @@ modules:
     sources:
       - type: git
         url: https://github.com/Bitpainter75/FerrumPix.git
-        tag: '0.9.97-3'
-        commit: 68b640e4a24028848ac96765db9c4168124d0b84
+        tag: '0.9.97-4'
+        commit: 84a6a48b1b5d5c4f2a1ffd629ef851ea0686ccb0
       - nuget-sources.json
