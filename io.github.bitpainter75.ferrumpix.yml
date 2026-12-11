@@ -196,6 +196,6 @@ modules:
     sources:
       - type: git
         url: https://github.com/Bitpainter75/FerrumPix.git
-        tag: '0.9.98-3'
-        commit: 83a78f92629b7e8a2c28de6c6efa75f0662260d8
+        tag: '0.9.98-5'
+        commit: c77f95fa349b25eab0d814c6f30e969a353e3d4d
       - nuget-sources.json
