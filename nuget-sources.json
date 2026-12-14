@@ -162,10 +162,10 @@
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/metadataextractor/2.9.3/metadataextractor.2.9.3.nupkg",
-        "sha512": "2296f374a599b1474553f5dd9e113b94573dc3a1f3a7fc49a3a5fc8a4f6f127b5edf0df42945443f5887ff5644a7b20dcf9c68a394f077399d49d7304137dc28",
+        "url": "https://api.nuget.org/v3-flatcontainer/metadataextractor/2.10.0/metadataextractor.2.10.0.nupkg",
+        "sha512": "a8ad76cccec2456ebd1a3996ab200fb6c8bca085d1f168437f68661015e2ff22239d0fb915e2b34d7714e0a0a3b6e3fea45522f7ee844425736833e6edcd8163",
         "dest": "nuget-sources",
-        "dest-filename": "metadataextractor.2.9.3.nupkg"
+        "dest-filename": "metadataextractor.2.10.0.nupkg"
     },
     {
         "type": "file",
