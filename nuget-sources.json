@@ -1,10 +1,10 @@
 [
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/avalonia/12.2.1/avalonia.12.2.1.nupkg",
-        "sha512": "d36e7d5523c337495b409bb0c557cc9f6c376e702d4758ef724cfebb44d5e69bfe79979b1924a09c23599045d7d9709a9fd39a439bea653d03c7ecb5a230d0cc",
+        "url": "https://api.nuget.org/v3-flatcontainer/avalonia/12.2.2/avalonia.12.2.2.nupkg",
+        "sha512": "f6607ef0d27337c8f9722d190333e9f87c5b6d20682c088deabe0879237a9ddb457c2f205549e800e54920bf7c78418c49c004349b1df66f9e86a0babc15d4e2",
         "dest": "nuget-sources",
-        "dest-filename": "avalonia.12.2.1.nupkg"
+        "dest-filename": "avalonia.12.2.2.nupkg"
     },
     {
         "type": "file",
@@ -29,87 +29,87 @@
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.desktop/12.2.1/avalonia.desktop.12.2.1.nupkg",
-        "sha512": "a5839fc07b1a73f38aec1ea336a40e04ec4ae8bb6059e711a3ef4c9c0f6b2d95f84da3a15d999bf2792d967bd3783b3d518c8a4fd9916cff53cc1e50d42ff7ad",
+        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.desktop/12.2.2/avalonia.desktop.12.2.2.nupkg",
+        "sha512": "151f562b0a5f4c64061823d14916e8be96ffcf900cfd408a0250e40d82321a6d4a2bb3e91cf9c7174df25e33c356775729dd2f34e3ef4df3cdb8418861c2dbaa",
         "dest": "nuget-sources",
-        "dest-filename": "avalonia.desktop.12.2.1.nupkg"
+        "dest-filename": "avalonia.desktop.12.2.2.nupkg"
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.fonts.inter/12.2.1/avalonia.fonts.inter.12.2.1.nupkg",
-        "sha512": "5da603726aef62f7336170d9c5991d4ca0a8d1dddd04f612bb01acf24e1046a772b2515a3908b5df33e321bce83198be9e1f573f131106d47351237c00db6d6c",
+        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.fonts.inter/12.2.2/avalonia.fonts.inter.12.2.2.nupkg",
+        "sha512": "fbff8ac5d6f2c805f2bb84ee7f618cad4e6ab06df165103055bdd68a91899133a8cb7aff7f1d09d9464f86e431a9ab8a4c112ec0ad10fa93502cde44b8db4d73",
         "dest": "nuget-sources",
-        "dest-filename": "avalonia.fonts.inter.12.2.1.nupkg"
+        "dest-filename": "avalonia.fonts.inter.12.2.2.nupkg"
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.freedesktop/12.2.1/avalonia.freedesktop.12.2.1.nupkg",
-        "sha512": "185ee9d1a94d5ea7e60e390ab59a1c1eddb530a69ab093b555ffdd87a620e9ae503caea3d9f6efacc149a3453e7a6b9c42db7dc3ae0ba9cbac762cc88f69ad10",
+        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.freedesktop/12.2.2/avalonia.freedesktop.12.2.2.nupkg",
+        "sha512": "c548ba245aa761c41e66c88ee64ca822f893cac9a632e96fa45cd1e1fdb85083d530661934e8f267fbd5eeece1552aea175e68ed21b75332b370a417c3420209",
         "dest": "nuget-sources",
-        "dest-filename": "avalonia.freedesktop.12.2.1.nupkg"
+        "dest-filename": "avalonia.freedesktop.12.2.2.nupkg"
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.freedesktop.atspi/12.2.1/avalonia.freedesktop.atspi.12.2.1.nupkg",
-        "sha512": "95630a826e960af0601a732927cc7bc8086123d085caad91c9d674cb0fc0f56c25ee7b4ec4226de7fdb99d316bad216d6ffacbc213a10e5b314dae6b0ee30ca8",
+        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.freedesktop.atspi/12.2.2/avalonia.freedesktop.atspi.12.2.2.nupkg",
+        "sha512": "7ae131311959b5205db94f420c9f4ae816f4dd0e164f4eaaed030c7e7ecb87ca54c10efa2d3a78f2e043964f893b5a45284b5882aed24fe8a24acbafbd483407",
         "dest": "nuget-sources",
-        "dest-filename": "avalonia.freedesktop.atspi.12.2.1.nupkg"
+        "dest-filename": "avalonia.freedesktop.atspi.12.2.2.nupkg"
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.harfbuzz/12.2.1/avalonia.harfbuzz.12.2.1.nupkg",
-        "sha512": "074e6a688c2a954c13d234ac1a1e97780c7830f73b05af2e96d725bd49676e60298cd4ba2b2b70ab3189f6c425923a64897db5e80e475515e31ed182165985b7",
+        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.harfbuzz/12.2.2/avalonia.harfbuzz.12.2.2.nupkg",
+        "sha512": "dc466b23cf95322c00a369988e6335af5450f8ac0ed085000fbe0278a4dd0682250c4630e506217a5cce655cf856dc3f59daff30d53929223587fc92816d229e",
         "dest": "nuget-sources",
-        "dest-filename": "avalonia.harfbuzz.12.2.1.nupkg"
+        "dest-filename": "avalonia.harfbuzz.12.2.2.nupkg"
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.headless/12.2.1/avalonia.headless.12.2.1.nupkg",
-        "sha512": "bacfa0fcb4940d0cd85d838b681c4b74721e5721c45823deeb89d0e2c042a0a0b03d3751b8caef9ab38cbd0d41a4e141814e73131aa094bbbeba65b17c8ba8c0",
+        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.headless/12.2.2/avalonia.headless.12.2.2.nupkg",
+        "sha512": "961730e0f918d884566f335db4d2b3b6534a8397deef6a4087b7ec0142c95e5fd68a52d38c7b29b9c8bf3cc7e97afb81b7581ca4b84bc538cbdddfb7fb6681d5",
         "dest": "nuget-sources",
-        "dest-filename": "avalonia.headless.12.2.1.nupkg"
+        "dest-filename": "avalonia.headless.12.2.2.nupkg"
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.native/12.2.1/avalonia.native.12.2.1.nupkg",
-        "sha512": "00ac7ee9c77769a482c1bba9e9126bbd7ff030847ea222d6334161fa159ac96d4006aa1a2467615a220e4c5d2d2004283022cc05e292d26e8538d121a3355d0a",
+        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.native/12.2.2/avalonia.native.12.2.2.nupkg",
+        "sha512": "e2ad15df6a577270431205fe9050dc0a6e139381e2291cf17104555f1f86bb893cdf6c861e4826d61cda351001bc7441e58b500cbe3d6079e0f9a29de7665d98",
         "dest": "nuget-sources",
-        "dest-filename": "avalonia.native.12.2.1.nupkg"
+        "dest-filename": "avalonia.native.12.2.2.nupkg"
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.remote.protocol/12.2.1/avalonia.remote.protocol.12.2.1.nupkg",
-        "sha512": "0a8d53892e1403a6bc3dc489922a3d54e6157f4ab6d2a8ca9c2904fef5a131ca25af7a216826f6b0191c08c76a142daacfdf4b3f0e726ec6e881f734632ebf4f",
+        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.remote.protocol/12.2.2/avalonia.remote.protocol.12.2.2.nupkg",
+        "sha512": "9208132b9477f78412958a885bc5c3d76b4ee17f3caa660bf9e8764881d10f68f9602c0d541afa27588483dca7dfc971c274bb2f61b482ec477f254939779791",
         "dest": "nuget-sources",
-        "dest-filename": "avalonia.remote.protocol.12.2.1.nupkg"
+        "dest-filename": "avalonia.remote.protocol.12.2.2.nupkg"
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.skia/12.2.1/avalonia.skia.12.2.1.nupkg",
-        "sha512": "1c176ba917076c9f8c25687919666107fe0de2f0a4d00b5b45982196dc45c12fa3687739c428292de60a96fd7795bef570c38ce7ca8ec74dd982aec1c6783664",
+        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.skia/12.2.2/avalonia.skia.12.2.2.nupkg",
+        "sha512": "a92ea09877e6dafc8010cb4f806c724adde5a5a163a53e598cae781cc8fd9129c95bd3993244b868265d55a82577ca4552b236c062a0d322ec3188eb94ab6004",
         "dest": "nuget-sources",
-        "dest-filename": "avalonia.skia.12.2.1.nupkg"
+        "dest-filename": "avalonia.skia.12.2.2.nupkg"
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.themes.fluent/12.2.1/avalonia.themes.fluent.12.2.1.nupkg",
-        "sha512": "d2d55b4f1a58db4566e882d0cb25ce40e5b2661f2df107630be48843b9cd5fec6b1b74b8522b9008833e9bd6c897451a37adfe74debf1279515dae3b72180791",
+        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.themes.fluent/12.2.2/avalonia.themes.fluent.12.2.2.nupkg",
+        "sha512": "06b82c2c562e1608e1debb557006cce353518b5770c5b8172dc936cf895b259b1d84961e672a55d1ebb9290711d6b969fcb10b910dacc3f1341103d498d80a5a",
         "dest": "nuget-sources",
-        "dest-filename": "avalonia.themes.fluent.12.2.1.nupkg"
+        "dest-filename": "avalonia.themes.fluent.12.2.2.nupkg"
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.win32/12.2.1/avalonia.win32.12.2.1.nupkg",
-        "sha512": "fe0f3d8d7f8c0bed73fb4a568b68a4dff159c4ce8ef8ae28d327b01c4630cf32611881cb594042630539f39a007e95695fcc28f55639e7c431a4a3a3806de2e3",
+        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.win32/12.2.2/avalonia.win32.12.2.2.nupkg",
+        "sha512": "bfecc9f8ddc1b2d80abbdea6c30e6185b2ff41d57c60683a62de2ebffd693d687c79cab36f89898d93315ac91bb9337a0fa0925588e13bbe267d64d8006dd095",
         "dest": "nuget-sources",
-        "dest-filename": "avalonia.win32.12.2.1.nupkg"
+        "dest-filename": "avalonia.win32.12.2.2.nupkg"
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.x11/12.2.1/avalonia.x11.12.2.1.nupkg",
-        "sha512": "36611e215a26b59c353f446a56999cee4c4a0037bbab81acd3bdef8e236d5543c0856762ecbf1e3ba8ec62d5d231475c9506e4617e9e1664be94cdc2edfd16f8",
+        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.x11/12.2.2/avalonia.x11.12.2.2.nupkg",
+        "sha512": "ceb3c8594290aea30fae35347dbd38f7c3d9d2c5f4c1bbe3d6328237a212c3f9464be2135ad58496499c0ff280a742841e38544981bfca63848b045f0214e7fd",
         "dest": "nuget-sources",
-        "dest-filename": "avalonia.x11.12.2.1.nupkg"
+        "dest-filename": "avalonia.x11.12.2.2.nupkg"
     },
     {
         "type": "file",
@@ -281,38 +281,38 @@
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/reactiveui/27.0.0/reactiveui.27.0.0.nupkg",
-        "sha512": "6e8091b271d8bab6e27d503783c3d753bfdc1ee3f02d51bc56ec59b375ad6b0ef26b9086af5f9626c75b717e2e0bf956d37a139ea0d813d1b021599a510d6dea",
+        "url": "https://api.nuget.org/v3-flatcontainer/reactiveui/28.0.0/reactiveui.28.0.0.nupkg",
+        "sha512": "f84d45ed92ee41d0e355e585c778ab8900bec937958cf1ad5d66503c3b1397710471a87dfa8c82c7633aff7dae7beeb35df558582e9f2fd690588a5054850d8f",
         "dest": "nuget-sources",
-        "dest-filename": "reactiveui.27.0.0.nupkg"
+        "dest-filename": "reactiveui.28.0.0.nupkg"
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/reactiveui.avalonia/12.1.7/reactiveui.avalonia.12.1.7.nupkg",
-        "sha512": "689cd5c8f4dc10b4995504152fd99d4c439aef57c1fba59ce510692525013716587b329143735410f73a540aa4635bc31e23d0b04e4fafe62582c67ebb933f98",
+        "url": "https://api.nuget.org/v3-flatcontainer/reactiveui.avalonia/12.1.9/reactiveui.avalonia.12.1.9.nupkg",
+        "sha512": "2e0d4d34abbec45393935351b767e777c348400fa37e3c684940167905c4529ba649419db99d47d4da1b25d0f4618d2010945a0c7ea2925b1930453e6b47c7d0",
         "dest": "nuget-sources",
-        "dest-filename": "reactiveui.avalonia.12.1.7.nupkg"
+        "dest-filename": "reactiveui.avalonia.12.1.9.nupkg"
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/reactiveui.binding/10.0.0/reactiveui.binding.10.0.0.nupkg",
-        "sha512": "3645b463082dc9d479f80b4cb4e5681801c296a33bd53beb67a7468d46cf6af0e96529b3ae07d444f66cb4a3131cee896d33f8817a326a79a92ac1bbb19205ab",
+        "url": "https://api.nuget.org/v3-flatcontainer/reactiveui.binding/12.1.0/reactiveui.binding.12.1.0.nupkg",
+        "sha512": "44cddb4200dcbc303b0a53f51dc1fbc87230607eb6a2717142b20aaaf51949178d7b9cb76c0d7ad2aa1da817dcfa73fe9a631b2a4df31b96832b48b1bbfdfe75",
         "dest": "nuget-sources",
-        "dest-filename": "reactiveui.binding.10.0.0.nupkg"
+        "dest-filename": "reactiveui.binding.12.1.0.nupkg"
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/reactiveui.binding.avalonia/10.0.0/reactiveui.binding.avalonia.10.0.0.nupkg",
-        "sha512": "fa6f32b80d47f1007c8b9383b1719dd58b9679ce4ca5951a7b024e06fbf6cd41842e72183ef23261b27b2dbd134b18d4f6be6166a3185758f9ee73f9372277ad",
+        "url": "https://api.nuget.org/v3-flatcontainer/reactiveui.binding.avalonia/12.1.0/reactiveui.binding.avalonia.12.1.0.nupkg",
+        "sha512": "9147275e4ffa4edb6e3cb1093e77b3e3e297fe95b317674b804d760f7f515b4655468fe6640faf6506454c27e2da2461b9b71f955f33331cb7090d7e75d63a2b",
         "dest": "nuget-sources",
-        "dest-filename": "reactiveui.binding.avalonia.10.0.0.nupkg"
+        "dest-filename": "reactiveui.binding.avalonia.12.1.0.nupkg"
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/reactiveui.core/27.0.0/reactiveui.core.27.0.0.nupkg",
-        "sha512": "882e7ccb90693567bde8e49cd812be92787aa041c6c8ed059486b6af7679408aa0327c1569ec1897b5bed4bffa29707cb5281bda4111a644f039154155a4f091",
+        "url": "https://api.nuget.org/v3-flatcontainer/reactiveui.core/28.0.0/reactiveui.core.28.0.0.nupkg",
+        "sha512": "38bbd413dd8b9fca351ba1238789e07332f980fae03873665cd8230382d37edbf3c96be76eaf2d5070e3f0ec69f5c42e9c6eee9d68b7f6cdc13c3ecfccb2803f",
         "dest": "nuget-sources",
-        "dest-filename": "reactiveui.core.27.0.0.nupkg"
+        "dest-filename": "reactiveui.core.28.0.0.nupkg"
     },
     {
         "type": "file",
@@ -323,31 +323,38 @@
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/reactiveui.primitives/10.0.0/reactiveui.primitives.10.0.0.nupkg",
-        "sha512": "4be20683d6f91c0a466b98189e937d32d3c210b3390b2d65c9f3599f544179baebd7c526e245a874f4dfe29a9f7821a4c60ab0fe174abef7cb8dc995ac51ac17",
+        "url": "https://api.nuget.org/v3-flatcontainer/reactiveui.disposables/10.2.3/reactiveui.disposables.10.2.3.nupkg",
+        "sha512": "8b52db5502aab0ba964ec0504ac7fc1b87dfc4bd5d9a13e3d9e963847203536a936a20c50606a19846234cc31c63527d79936c0b3ecac3717e70e2e7bc5f7f7f",
         "dest": "nuget-sources",
-        "dest-filename": "reactiveui.primitives.10.0.0.nupkg"
+        "dest-filename": "reactiveui.disposables.10.2.3.nupkg"
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/reactiveui.primitives.avalonia/10.0.0/reactiveui.primitives.avalonia.10.0.0.nupkg",
-        "sha512": "fef85bb4bfc888881b397f817e1ec8d231562e9a8035d29c095bb240c78082897c08008bfa5d73efed58b81979227ac24d99db727836daeef4f56c8346ebca88",
+        "url": "https://api.nuget.org/v3-flatcontainer/reactiveui.primitives/10.2.3/reactiveui.primitives.10.2.3.nupkg",
+        "sha512": "4352aa2fd68fbc991b2a37a9835f9a72b0339fc9f30516d028d01d95bcf1f456708d04f4c5c508d0d6a544eafddc900dc5f64a91f931c43f300f36a189a17be7",
         "dest": "nuget-sources",
-        "dest-filename": "reactiveui.primitives.avalonia.10.0.0.nupkg"
+        "dest-filename": "reactiveui.primitives.10.2.3.nupkg"
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/reactiveui.primitives.core/10.0.0/reactiveui.primitives.core.10.0.0.nupkg",
-        "sha512": "90aebf89f1dc895031efc7300bdec8aec41adc1fb097b948fd47e928b1d4c4bf1ffbd667ef8ed5b26d98eeae6bf55b74c8d7fa5384a9a606d20cc7af022bbfc8",
+        "url": "https://api.nuget.org/v3-flatcontainer/reactiveui.primitives.avalonia/10.2.3/reactiveui.primitives.avalonia.10.2.3.nupkg",
+        "sha512": "6d79994955d6be21f83ae87d020f6d723b910d6ea67201827547170c3789a30c3810aba9d9b0640b598bfcdea5a01328ed3666f0fc51318d8abdf5b0eb2cc61f",
         "dest": "nuget-sources",
-        "dest-filename": "reactiveui.primitives.core.10.0.0.nupkg"
+        "dest-filename": "reactiveui.primitives.avalonia.10.2.3.nupkg"
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/reactiveui.sourcegenerators/5.0.0/reactiveui.sourcegenerators.5.0.0.nupkg",
-        "sha512": "ff28af0d8ea3b1c0b9732a1f30dfb8a0bf9b2396397632c37b37371ae088ac48d3d352c173040b42bc134c3c32e1f1a71814b39213e79bf47620eed3d348701b",
+        "url": "https://api.nuget.org/v3-flatcontainer/reactiveui.primitives.core/10.2.3/reactiveui.primitives.core.10.2.3.nupkg",
+        "sha512": "4db074f65e14c158b5b77e20b9313c31187245de599c7bade79a5f455e23e516eea1787b2b8f06e5decb3f13e1dcede71a6cce32598600e4e89a3259f08f8ebb",
         "dest": "nuget-sources",
-        "dest-filename": "reactiveui.sourcegenerators.5.0.0.nupkg"
+        "dest-filename": "reactiveui.primitives.core.10.2.3.nupkg"
+    },
+    {
+        "type": "file",
+        "url": "https://api.nuget.org/v3-flatcontainer/reactiveui.sourcegenerators/7.1.0/reactiveui.sourcegenerators.7.1.0.nupkg",
+        "sha512": "a0c9d90d8c26a6bb13012a7b846aac605d119b90893574fb875a352f3d8140b639e7e9abecb1ac46986fb306b8bab2082444f3d5e51c2708c4b713a3b20976e4",
+        "dest": "nuget-sources",
+        "dest-filename": "reactiveui.sourcegenerators.7.1.0.nupkg"
     },
     {
         "type": "file",
