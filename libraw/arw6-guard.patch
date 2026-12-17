@@ -1,11 +1,11 @@
 Sony ARW6 decoder: reject damaged tiles instead of crashing, output unchanged.
 
 A tile of 2 to 14 rows is padded to 16 rows and keeps a guard row, which
-leaves no row for the low band (low_count 0). The guard synthesis then reads
-row 0 of an empty plane in sony_arw6_inv53_axis0_high_leading, and a crafted
-file crashes the process. The tile height is checked nowhere else. Such a tile
-is now rejected with LIBRAW_EXCEPTION_IO_CORRUPT, so libraw_unpack returns an
-error; the low band is also required to be non-empty where it is read.
+leaves no row for the low band (low_count 0). LibRaw checks low_count itself
+since 0bdd3ed ("ARW6 decoder: check against zero-sized plane"); this patch
+additionally requires a non-empty low band where the guard synthesis in
+sony_arw6_inv53_axis0_high_leading reads row 0 of it, so a damaged tile ends
+as LIBRAW_EXCEPTION_IO_CORRUPT there as well.
 
 Coefficients with a shift reach almost 2^34 and were truncated to int32_t;
 a coefficient that does not fit is now rejected as corrupt. The sign is
@@ -14,12 +14,12 @@ Both give the same values as before wherever the old code did not overflow.
 The sums in the wavelet synthesis are left as they are: they only overflow
 for data no valid file contains, and the result is clamped before the curve.
 
-Against LibRaw 40fb564486681a04eba0318058b0519f4f69eba8, apply with patch -p1.
+Against LibRaw 81b02b2d1a20fccdf6cc957fe4a689671be37554, apply with patch -p1.
 The source file uses LF line endings.
 
 --- a/src/decoders/sony_arw6.cpp
 +++ b/src/decoders/sony_arw6.cpp
-@@ -719,7 +719,14 @@
+@@ -719,7 +719,14 @@ static void sony_arw6_decode_coeff_group(SonyArw6NativeBits &br, int nbits,
      uint32_t x = nbits > 0 ? br.read_bits(nbits) : 0;
      int32_t v = int32_t(x);
      if (shift > 0 && x > 0)
@@ -35,7 +35,7 @@ The source file uses LF line endings.
      vals[i] = v;
    }
  }
-@@ -729,8 +736,9 @@
+@@ -729,8 +736,9 @@ static void sony_arw6_apply_signs(SonyArw6NativeBits &br, int32_t vals[4])
    for (int i = 0; i < 4; i++)
      if (vals[i] > 0)
      {
@@ -47,7 +47,7 @@ The source file uses LF line endings.
      }
  }
  
-@@ -1055,6 +1063,9 @@
+@@ -1055,6 +1063,9 @@ static SonyArw6Plane sony_arw6_inv53_axis1(const SonyArw6Plane &low,
  static SonyArw6Plane sony_arw6_inv53_axis0_high_leading(
      const SonyArw6Plane &low, const SonyArw6Plane &high)
  {
@@ -57,13 +57,3 @@ The source file uses LF line endings.
    sony_arw6_require(low.cols == high.cols);
    sony_arw6_require(high.rows == low.rows || high.rows == low.rows + 1);
    SonyArw6Plane lo2(low.rows, low.cols);
-@@ -1403,6 +1414,9 @@
-   const int low_rows = padded_height / 16;
-   const int low_start = guarded_height ? 1 : 0;
-   const int low_count = low_rows - low_start;
-+  // A tile of 2 to 14 rows is padded to 16 and keeps a guard row, which leaves
-+  // no row for the low band; the guard synthesis cannot work on that.
-+  sony_arw6_require(low_count > 0);
- 
-   std::vector<SonyArw6Plane> g0 =
-       sony_arw6_decode_packet_arrays(stream, stream_size, dir,
