@@ -516,5 +516,12 @@
         "sha512": "ce6d337607a41e0faed58b96ce4727403b3f06769bc360321dc9b9296b96f73c8e58da6936778b41c656d918da4000832cf8f998b6e71b2d12728b799f93fa9a",
         "dest": "nuget-sources",
         "dest-filename": "xmpcore.6.1.10.1.nupkg"
+    },
+    {
+        "type": "file",
+        "url": "https://api.nuget.org/v3-flatcontainer/zstdsharp.port/0.9.1/zstdsharp.port.0.9.1.nupkg",
+        "sha512": "ca0247e2378ecf77a3650b0190d4f71b117625dba327d37cd1d3a132554d2a3953f74aaf7b9f07f9f10b4b4afe319c6a2978da77e9e31f0edcf351e438f0350a",
+        "dest": "nuget-sources",
+        "dest-filename": "zstdsharp.port.0.9.1.nupkg"
     }
 ]
