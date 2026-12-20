@@ -267,17 +267,17 @@
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/microsoft.win32.systemevents/6.0.0/microsoft.win32.systemevents.6.0.0.nupkg",
-        "sha512": "5e274ace996c3eba63099ed5116f9dc39f69f684f7c1e7623c28c3c73988b75c67dfcc929a50a761f0222df243dd540720a6e588e91dfa784f81bfce7a893875",
+        "url": "https://api.nuget.org/v3-flatcontainer/microsoft.win32.systemevents/8.0.0/microsoft.win32.systemevents.8.0.0.nupkg",
+        "sha512": "25016c508653fbf463c52d8fc3d2773b7c211c2402c4ea7b4aa987fb29c851d3f80c5e7abbcace2d4d5e061ae290524e8029afbc49a37d7e5186fe06aa4609b2",
         "dest": "nuget-sources",
-        "dest-filename": "microsoft.win32.systemevents.6.0.0.nupkg"
+        "dest-filename": "microsoft.win32.systemevents.8.0.0.nupkg"
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/qrcoder/1.9.0/qrcoder.1.9.0.nupkg",
-        "sha512": "2a5a484bcfaede73ce46e5e9a895702b9e5df924a9401dece59bf1c252538b54162002ea90f8950ae73255cfb09d9c9530fdb0db9633f4170ffd44f29a30aa29",
+        "url": "https://api.nuget.org/v3-flatcontainer/qrcoder/1.10.0/qrcoder.1.10.0.nupkg",
+        "sha512": "fbcb27d0fe6911965623792436d297ae9291c8bacaa063e013450f24823b255b75dd816d2a5a18022e9416bce2dffc4587afc5ffaae28c447d0b6faaeef42043",
         "dest": "nuget-sources",
-        "dest-filename": "qrcoder.1.9.0.nupkg"
+        "dest-filename": "qrcoder.1.10.0.nupkg"
     },
     {
         "type": "file",
@@ -491,10 +491,10 @@
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/system.drawing.common/6.0.0/system.drawing.common.6.0.0.nupkg",
-        "sha512": "d61f0a3e01c3eac15f13fc1ba04a2c7ce4eac956400b2faa361fecabd3836d49d5bd344f3985ee3d94cdc3f6a72b8e07e423cdb2965b4f5ca2222b5de32988e4",
+        "url": "https://api.nuget.org/v3-flatcontainer/system.drawing.common/8.0.34/system.drawing.common.8.0.34.nupkg",
+        "sha512": "ca36e3808dbcf12a28bd8043cae6050ef372fcfabc1bc729dd1f0e842d8c5a0c9a71798ab1ac51104677db4ad7352d95238815d192d8183d3029d1925342c47d",
         "dest": "nuget-sources",
-        "dest-filename": "system.drawing.common.6.0.0.nupkg"
+        "dest-filename": "system.drawing.common.8.0.34.nupkg"
     },
     {
         "type": "file",
