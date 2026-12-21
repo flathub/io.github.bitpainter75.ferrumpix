@@ -35,20 +35,24 @@ modules:
       - --enable-openmp
     sources:
       - type: archive
-        url: https://github.com/LibRaw/LibRaw/archive/81b02b2d1a20fccdf6cc957fe4a689671be37554.tar.gz
-        sha256: 83626bd442484611d6c1e525858e3e3dc8e61b844e65b6498ec11b9a99963636
+        url: https://github.com/LibRaw/LibRaw/archive/5c2033c0284a39072cb5d918955309c04c9db301.tar.gz
+        sha256: 460e78bf44ad5c457b3be473576ccc4255505465a2690dae44f072cf1214245e
       - type: patch
         path: libraw/fbdd-parallel.patch
       - type: patch
         path: libraw/arw6-guard.patch
       - type: patch
         path: libraw/nikon-he-off.patch
+      - type: patch
+        path: libraw/xtrans-halfsize-race.patch
       - type: file
         path: libraw/fbdd-parallel.patch
       - type: file
         path: libraw/arw6-guard.patch
       - type: file
         path: libraw/nikon-he-off.patch
+      - type: file
+        path: libraw/xtrans-halfsize-race.patch
       - type: shell
         commands:
           - autoreconf -fi
@@ -56,6 +60,7 @@ modules:
       - install -Dm644 fbdd-parallel.patch /app/share/licenses/io.github.bitpainter75.ferrumpix/libraw/fbdd-parallel.patch
       - install -Dm644 arw6-guard.patch /app/share/licenses/io.github.bitpainter75.ferrumpix/libraw/arw6-guard.patch
       - install -Dm644 nikon-he-off.patch /app/share/licenses/io.github.bitpainter75.ferrumpix/libraw/nikon-he-off.patch
+      - install -Dm644 xtrans-halfsize-race.patch /app/share/licenses/io.github.bitpainter75.ferrumpix/libraw/xtrans-halfsize-race.patch
     cleanup:
       - /include
       - /lib/pkgconfig
@@ -196,6 +201,6 @@ modules:
     sources:
       - type: git
         url: https://github.com/Bitpainter75/FerrumPix.git
-        tag: '1.0.1-2'
-        commit: 86d4941843e01837b9d91b4fcc65ae8f7bad1165
+        tag: '1.0.1-3'
+        commit: e0c25eafb8ed34597853b29f5a1882354ea4a014
       - nuget-sources.json
