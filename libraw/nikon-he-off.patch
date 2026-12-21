@@ -13,7 +13,7 @@ returns LIBRAW_FILE_UNSUPPORTED instead of decoding the image. The three
 virtual decode loops keep stub bodies so the class layout and its vtable stay
 the same. Every other format is untouched.
 
-Against LibRaw 0dddc50275e5254eab3740232a1cdcdedc82a344, apply with patch -p1.
+Against LibRaw 5c2033c0284a39072cb5d918955309c04c9db301, apply with patch -p1.
 The source files use LF line endings.
 
 --- a/src/decoders/nikonhe.cpp
@@ -30,7 +30,7 @@ The source files use LF line endings.
  #if !defined(_WIN32)
  #if LibRawBigEndian
  #define be64p(x) (x)
-@@ -3031,3 +3036,27 @@
+@@ -3037,3 +3042,27 @@
  	if(rv)
        throw LIBRAW_EXCEPTION_DECODE_RAW;
  }
